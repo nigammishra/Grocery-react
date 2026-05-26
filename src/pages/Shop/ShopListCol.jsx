@@ -1,14 +1,14 @@
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import "@fortawesome/fontawesome-free/css/all.min.css";
-// import { MagnifyingGlass } from "react-loader-spinner";
+
 import assortment from "../../images/assortment-citrus-fruits.png";
 import productimg1 from "../../images/product-img-1.jpg";
 import productimg2 from "../../images/product-img-2.jpg";
 import productimg3 from "../../images/product-img-3.jpg";
 import productimg4 from "../../images/product-img-4.jpg";
 import productimg5 from "../../images/product-img-5.jpg";
-// import productimg6 from "../../images/product-img-6.jpg";
+
 import { MagnifyingGlass } from "react-loader-spinner";
 
 const dropdownData = [
@@ -91,31 +91,8 @@ const ShopListCol = () => {
         setOpenDropdowns([...openDropdowns, index]);
       }
     };
-    // loading
-    // const [loaderStatus, setLoaderStatus] = useState(true);
-    // useEffect(() => {
-    //   setTimeout(() => {
-    //     setLoaderStatus(false);
-    //   }, 1500);
-    // }, []);
 
     return (
-      //   <div>
-      //     {loaderStatus ? (
-      //       <div className="loader-container">
-      //         {/* <PulseLoader loading={loaderStatus} size={50} color="#0aad0a" /> */}
-      //         <MagnifyingGlass
-      //           visible={true}
-      //           height="100"
-      //           width="100"
-      //           ariaLabel="magnifying-glass-loading"
-      //           wrapperStyle={{}}
-      //           wrapperclassName="magnifying-glass-wrapper"
-      //           glassColor="#c0efff"
-      //           color="#0aad0a"
-      //         />
-      //       </div>
-      //     ) : (
       <>
         <div>
           <div className="container">
