@@ -30,37 +30,37 @@ It includes multiple shopping pages, product layouts, account-related pages, and
 ## 📸 Project Screenshots
 
 <p align="center">
-  <img src="./src/Demoimages/01.png" width="48%" alt="FreshCart Homepage"/>
-  <img src="./src/Demoimages/02.png" width="48%" alt="FreshCart Website Preview"/>
+  <img src="./src/Demoimages/01.png" width="45%" alt="FreshCart Homepage"/>
+  <img src="./src/Demoimages/02.png" width="45%" alt="FreshCart Website Preview"/>
 </p>
 
 <p align="center">
-  <img src="./src/Demoimages/03.png" width="48%" alt="FreshCart Shopping Page"/>
-  <img src="./src/Demoimages/04.png" width="48%" alt="FreshCart Product Page"/>
+  <img src="./src/Demoimages/03.png" width="45%" alt="FreshCart Shopping Page"/>
+  <img src="./src/Demoimages/04.png" width="45%" alt="FreshCart Product Page"/>
 </p>
 
 <p align="center">
-  <img src="./src/Demoimages/05.png" width="48%" alt="FreshCart Product Layout"/>
-  <img src="./src/Demoimages/06.png" width="48%" alt="FreshCart Shopping Interface"/>
+  <img src="./src/Demoimages/05.png" width="45%" alt="FreshCart Product Layout"/>
+  <img src="./src/Demoimages/06.png" width="45%" alt="FreshCart Shopping Interface"/>
 </p>
 
 <p align="center">
-  <img src="./src/Demoimages/07.png" width="48%" alt="FreshCart Cart Page"/>
-  <img src="./src/Demoimages/08.png" width="48%" alt="FreshCart Wishlist Page"/>
+  <img src="./src/Demoimages/07.png" width="45%" alt="FreshCart Cart Page"/>
+  <img src="./src/Demoimages/08.png" width="45%" alt="FreshCart Wishlist Page"/>
 </p>
 
 <p align="center">
-  <img src="./src/Demoimages/09.png" width="48%" alt="FreshCart Checkout Page"/>
-  <img src="./src/Demoimages/10.png" width="48%" alt="FreshCart Account Page"/>
+  <img src="./src/Demoimages/09.png" width="45%" alt="FreshCart Checkout Page"/>
+  <img src="./src/Demoimages/10.png" width="45%" alt="FreshCart Account Page"/>
 </p>
 
 <p align="center">
-  <img src="./src/Demoimages/11.png" width="48%" alt="FreshCart Store Page"/>
-  <img src="./src/Demoimages/12.png" width="48%" alt="FreshCart Website Design"/>
+  <img src="./src/Demoimages/11.png" width="45%" alt="FreshCart Store Page"/>
+  <img src="./src/Demoimages/12.png" width="45%" alt="FreshCart Website Design"/>
 </p>
 
 <p align="center">
-  <img src="./src/Demoimages/13.png" width="48%" alt="FreshCart Website Preview"/>
+  <img src="./src/Demoimages/13.png" width="45%" alt="FreshCart Website Preview"/>
 </p>
 
 ---
