@@ -1,21 +1,15 @@
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import "@fortawesome/fontawesome-free/css/all.min.css";
-import productimg1 from "../../images/product-img-1.jpg";
-import productimg2 from "../../images/product-img-2.jpg";
-import productimg3 from "../../images/product-img-3.jpg";
-import productimg4 from "../../images/product-img-4.jpg";
-import productimg5 from "../../images/product-img-5.jpg";
-import productimg6 from "../../images/product-img-6.jpg";
 import { MagnifyingGlass } from "react-loader-spinner";
 import ScrollToTop from "../ScrollToTop";
 
 const MyAccountOrder = () => {
   // loading
-  const [loaderStatus, setLoaderStatus] = useState(true);
+  const [loaderEstado, setLoaderEstado] = useState(true);
   useEffect(() => {
     setTimeout(() => {
-      setLoaderStatus(false);
+      setLoaderEstado(false);
     }, 1500);
   }, []);
 
@@ -36,7 +30,7 @@ const MyAccountOrder = () => {
               <div className="col-12">
                 <div className="p-6 d-flex justify-content-between align-items-center d-md-none">
                   {/* heading */}
-                  <h3 className="fs-5 mb-0">Account Setting</h3>
+                  <h3 className="fs-5 mb-0">Configuración de cuenta</h3>
                   {/* button */}
                   <button
                     className="btn btn-outline-gray-400 text-muted d-md-none"
@@ -62,7 +56,7 @@ const MyAccountOrder = () => {
                         to="/MyAccountOrder"
                       >
                         <i className="fas fa-shopping-bag me-2" />
-                        Your Orders
+                        Mis pedidos
                       </Link>
                     </li>
                     {/* nav item */}
@@ -111,9 +105,9 @@ const MyAccountOrder = () => {
 
               <div className="col-lg-9 col-md-8 col-12">
                 <div>
-                  {loaderStatus ? (
+                  {loaderEstado ? (
                     <div className="loader-container">
-                      {/* <PulseLoader loading={loaderStatus} size={50} color="#0aad0a" /> */}
+                      {/* <PulseLoader loading={loaderEstado} size={50} color="#0aad0a" /> */}
                       <MagnifyingGlass
                         visible={true}
                         height="100"
@@ -129,7 +123,7 @@ const MyAccountOrder = () => {
                     <>
                       <div className="p-6 p-lg-10">
                         {/* heading */}
-                        <h2 className="mb-6">Your Orders</h2>
+                        <h2 className="mb-6">Mis pedidos</h2>
                         <div className="table-responsive border-0">
                           {/* Table */}
                           <table className="table mb-0 text-nowrap">
@@ -141,7 +135,7 @@ const MyAccountOrder = () => {
                                 <th className="border-0">Order</th>
                                 <th className="border-0">Date</th>
                                 <th className="border-0">Items</th>
-                                <th className="border-0">Status</th>
+                                <th className="border-0">Estado</th>
                                 <th className="border-0">Amount</th>
                                 <th className="border-0" />
                               </tr>
@@ -153,9 +147,9 @@ const MyAccountOrder = () => {
                                   <Link to="#">
                                     {" "}
                                     <img
-                                      src={productimg1}
+                                      src="/images/producto-predeterminado.svg"
                                       alt="Ecommerce"
-                                      className="icon-shape icon-xl"
+                                      className="icon-shape icon-xl predetermined-img"
                                     />
                                   </Link>
                                 </td>
@@ -183,7 +177,7 @@ const MyAccountOrder = () => {
                                 <td className="align-middle border-top-0">1</td>
                                 <td className="align-middle border-top-0">
                                   <span className="badge bg-warning">
-                                    Processing
+                                    En proceso
                                   </span>
                                 </td>
                                 <td className="align-middle border-top-0">
@@ -200,9 +194,9 @@ const MyAccountOrder = () => {
                                   <Link to="#">
                                     {" "}
                                     <img
-                                      src={productimg2}
+                                      src="/images/producto-predeterminado.svg"
                                       alt="Ecommerce"
-                                      className="icon-shape icon-xl"
+                                      className="icon-shape icon-xl predetermined-img"
                                     />
                                   </Link>
                                 </td>
@@ -247,9 +241,9 @@ const MyAccountOrder = () => {
                                   <Link to="#">
                                     {" "}
                                     <img
-                                      src={productimg3}
+                                      src="/images/producto-predeterminado.svg"
                                       alt="Ecommerce"
-                                      className="icon-shape icon-xl"
+                                      className="icon-shape icon-xl predetermined-img"
                                     />
                                   </Link>
                                 </td>
@@ -293,9 +287,9 @@ const MyAccountOrder = () => {
                                   <Link to="#">
                                     {" "}
                                     <img
-                                      src={productimg4}
+                                      src="/images/producto-predeterminado.svg"
                                       alt="Ecommerce"
-                                      className="icon-shape icon-xl"
+                                      className="icon-shape icon-xl predetermined-img"
                                     />
                                   </Link>
                                 </td>
@@ -340,9 +334,9 @@ const MyAccountOrder = () => {
                                   <Link to="#">
                                     {" "}
                                     <img
-                                      src={productimg5}
+                                      src="/images/producto-predeterminado.svg"
                                       alt="Ecommerce"
-                                      className="icon-shape icon-xl"
+                                      className="icon-shape icon-xl predetermined-img"
                                     />
                                   </Link>
                                 </td>
@@ -387,9 +381,9 @@ const MyAccountOrder = () => {
                                   <Link to="#">
                                     {" "}
                                     <img
-                                      src={productimg6}
+                                      src="/images/producto-predeterminado.svg"
                                       alt="Ecommerce"
-                                      className="icon-shape icon-xl"
+                                      className="icon-shape icon-xl predetermined-img"
                                     />
                                   </Link>
                                 </td>
@@ -472,7 +466,7 @@ const MyAccountOrder = () => {
                   href="/MyAccountOrder"
                 >
                   <i className="fas fa-shopping-bag me-2" />
-                  Your Orders
+                  Mis pedidos
                 </a>
               </li>
               {/* nav item */}

@@ -4,42 +4,18 @@ import slider2 from "../images/slider-2.jpg";
 import adbanner1 from "../images/ad-banner-1.jpg";
 import adbanner2 from "../images/ad-banner-2.jpg";
 import adbanner3 from "../images/ad-banner-3.jpg";
-import attaricedal from "../images/atta-rice-dal.png";
-import petcare from "../images/pet-care.png";
-import cleaningessentials from "../images/cleaning-essentials.png";
-import babycare from "../images/baby-care.png";
-import chickenmeatfish from "../images/chicken-meat-fish.png";
-import colddrinksjuices from "../images/cold-drinks-juices.png";
-import teacoffeedrinks from "../images/tea-coffee-drinks.png";
 import instantfood from "../images/instant-food.png";
 import bakerybiscuits from "../images/bakery-biscuits.png";
 import snackmunchies from "../images/snack-munchies.png";
 import fruitsvegetables from "../images/fruits-vegetables.png";
 import dairybreadeggs from "../images/dairy-bread-eggs.png";
-import grocerybanner from "../images/grocery-banner.png";
-import grocerybanner2 from "../images/grocery-banner-2.jpg";
 import map from "../images/map.png";
 import iphone from "../images/iphone-2.png";
-import googleplay from "../images/googleplay-btn.svg";
-import appstore from "../images/appstore-btn.svg";
 import bannerdeal from "../images/banner-deal1.jpg";
-import product11 from "../images/product-img-11.jpg";
-import product12 from "../images/product-img-12.jpg";
-import product13 from "../images/product-img-13.jpg";
 import clock from "../images/clock.svg";
 import gift from "../images/gift.svg";
 import package1 from "../images/package.svg";
 import refresh from "../images/refresh-cw.svg";
-import product1 from "../images/category-baby-care.jpg";
-import product2 from "../images/category-atta-rice-dal.jpg";
-import product3 from "../images/category-bakery-biscuits.jpg";
-import product4 from "../images/category-chicken-meat-fish.jpg";
-import product5 from "../images/category-cleaning-essentials.jpg";
-import product6 from "../images/category-dairy-bread-eggs.jpg";
-import product7 from "../images/category-instant-food.jpg";
-import product8 from "../images/category-pet-care.jpg";
-import product9 from "../images/category-snack-munchies.jpg";
-import product10 from "../images/category-tea-coffee-drinks.jpg";
 import { Link } from "react-router-dom";
 import React, { useState } from "react";
 import ProductItem from "../ProductList/ProductItem";
@@ -209,7 +185,7 @@ const Home = () => {
       <div>
         {loaderStatus ? (
           <div className="loader-container">
-            {/* <PulseLoader loading={loaderStatus} size={50} color="#0aad0a" /> */}
+            {/* <PulseLoader loading={loaderStatus} size={50} color="#D96800" /> */}
             <MagnifyingGlass
               visible={true}
               height="100"
@@ -218,7 +194,7 @@ const Home = () => {
               wrapperStyle={{}}
               wrapperclassName="magnifying-glass-wrapper"
               glassColor="#c0efff"
-              color="#0aad0a"
+              color="#D96800"
             />
           </div>
         ) : (
@@ -251,17 +227,16 @@ const Home = () => {
                         >
                           <div className="ps-lg-12 py-lg-16 col-xxl-5 col-md-7 py-14 px-8 text-xs-center">
                             <span className="badge text-bg-warning">
-                              Opening Sale Discount 50%
+                              Hecho en casa, con amor
                             </span>
                             <h2 className="text-dark display-5 fw-bold mt-4">
-                              SuperMarket Daily <br /> Fresh Grocery
+                              Sabores caseros <br /> preparados con amor
                             </h2>
                             <p className="lead">
-                              Introduced a new model for online grocery shopping
-                              and convenient home delivery.
+                              Dulces, comidas saladas, bebidas naturales y postres hechos en casa.
                             </p>
-                            <Link to="#!" className="btn btn-dark mt-3">
-                              Shop Now{" "}
+                            <Link to="/Shop" className="btn btn-antojo-primary mt-3">
+                              Ver productos{" "}
                               <i className="feather-icon icon-arrow-right ms-1" />
                             </Link>
                           </div>
@@ -278,18 +253,17 @@ const Home = () => {
                         >
                           <div className="ps-lg-12 py-lg-16 col-xxl-5 col-md-7 py-14 px-8 text-xs-center">
                             <span className="badge text-bg-warning">
-                              Free Shipping - orders over $100
+                              Preparación artesanal
                             </span>
                             <h2 className="text-dark display-5 fw-bold mt-4">
-                              Free Shipping on <br /> orders over{" "}
-                              <span className="text-primary">$100</span>
+                              Ingredientes <br /> seleccionados{" "}
+                              <span className="text-primary">con amor</span>
                             </h2>
                             <p className="lead">
-                              Free Shipping to First-Time Customers Only, After
-                              promotions and discounts are applied.
+                              Cada producto es preparado con ingredientes seleccionados para cada preparación.
                             </p>
-                            <Link to="#!" className="btn btn-dark mt-3">
-                              Shop Now{" "}
+                            <Link to="/Shop" className="btn btn-antojo-primary mt-3">
+                              Ver productos{" "}
                               <i className="feather-icon icon-arrow-right ms-1" />
                             </Link>
                           </div>
@@ -306,7 +280,7 @@ const Home = () => {
                         className="carousel-control-prev-icon"
                         aria-hidden="true"
                       />
-                      <span className="visually-hidden">Previous</span>
+                      <span className="visually-hidden">Anterior</span>
                     </Link>
                     <Link
                       className="carousel-control-next"
@@ -318,7 +292,7 @@ const Home = () => {
                         className="carousel-control-next-icon"
                         aria-hidden="true"
                       />
-                      <span className="visually-hidden">Next</span>
+                      <span className="visually-hidden">Siguiente</span>
                     </Link>
                   </div>
                 </div>
@@ -344,19 +318,17 @@ const Home = () => {
                             {/* text */}
                             <div className="ms-lg-4">
                               <h1 className="fs-2 mb-1">
-                                Welcome to FreshCart
+                                Bienvenido a Antojo Casero
                               </h1>
                               <span>
-                                Download the app get free food &amp;{" "}
-                                <span className="text-primary">$30</span> off on
-                                your first order.
+                                Hecho en casa, con amor.
                               </span>
                             </div>
                           </div>
                           <div className="mt-3 mt-lg-0">
                             {/* btn */}
-                            <Link to="#" className="btn btn-dark">
-                              Download FreshCart App
+                            <Link to="/Shop" className="btn btn-antojo-primary">
+                              Ver productos
                             </Link>
                           </div>
                         </div>
@@ -385,20 +357,14 @@ const Home = () => {
                             />
                             <div className="banner-text">
                               <h3 className="mb-0 fw-bold">
-                                10% cashback on <br />
-                                personal care{" "}
+                                Comidas saladas <br />
+                                preparadas artesanalmente{" "}
                               </h3>
                               <div className="mt-4 mb-5 fs-5">
-                                <p className="mb-0">Max cashback: $12</p>
-                                <span>
-                                  Code:{" "}
-                                  <span className="fw-bold text-dark">
-                                    CARE12
-                                  </span>
-                                </span>
+                                <p className="mb-0">Hechas con ingredientes seleccionados</p>
                               </div>
-                              <Link to="#" className="btn btn-dark">
-                                Shop Now
+                              <Link to="/Shop" className="btn btn-antojo-primary">
+                                Ver productos
                               </Link>
                             </div>
                             {/* Banner Content */}
@@ -421,15 +387,15 @@ const Home = () => {
                             <div className="banner-text">
                               {/* Banner Content */}
                               <h3 className=" fw-bold mb-2">
-                                Say yes to <br />
-                                season’s fresh{" "}
+                                Bebidas naturales <br />
+                                {" "}
                               </h3>
                               <p className="fs-5">
-                                Refresh your day <br />
-                                the fruity way
+                                Jugos caseros <br />
+                                y refrescantes
                               </p>
-                              <Link to="#" className="btn btn-dark mt-2">
-                                Shop Now
+                              <Link to="/Shop" className="btn btn-antojo-primary mt-2">
+                                Ver productos
                               </Link>
                             </div>
                           </div>
@@ -449,17 +415,17 @@ const Home = () => {
                             {/* Banner Content */}
                             <div className="banner-text">
                               <h3 className="fs-2 fw-bold lh-1 mb-2">
-                                When in doubt,
+                                Postres caseros
                                 <br />
-                                eat ice cream{" "}
+                                {" "}
                               </h3>
                               <p className="fs-5">
-                                Enjoy a scoop of
+                                Bizcochuelos
                                 <br />
-                                summer today
+                                y más
                               </p>
-                              <Link to="#" className="btn btn-dark">
-                                Shop Now
+                              <Link to="/Shop" className="btn btn-antojo-primary">
+                                Ver productos
                               </Link>
                             </div>
                           </div>
@@ -482,9 +448,9 @@ const Home = () => {
                         <div className="section-head text-center mt-8">
                           <h3
                             className="h3style"
-                            data-title="Shop Popular Categories"
+                            data-title="Elegí lo que más te gusta"
                           >
-                            Shop Popular Categories
+                            Elegí lo que más te gusta
                           </h3>
                           <div className="wt-separator bg-primarys"></div>
                           <div className="wt-separator2 bg-primarys"></div>
@@ -510,7 +476,7 @@ const Home = () => {
                               <h5 className="fs-6 mb-0">
                                 {" "}
                                 <Link to="#" className="text-inherit">
-                                  Dairy, Bread &amp; Eggs
+                                  Dulce
                                 </Link>
                               </h5>
                             </div>
@@ -534,7 +500,7 @@ const Home = () => {
                               <h5 className="fs-6 mb-0">
                                 {" "}
                                 <Link to="#" className="text-inherit">
-                                  Fruits &amp; Vegetables
+                                  Salado
                                 </Link>
                               </h5>
                             </div>
@@ -558,7 +524,7 @@ const Home = () => {
                               <h5 className="fs-6 mb-0">
                                 {" "}
                                 <Link to="#" className="text-inherit">
-                                  Snack &amp; Munchies
+                                  Bebidas
                                 </Link>
                               </h5>
                             </div>
@@ -582,7 +548,7 @@ const Home = () => {
                               <h5 className="fs-6 mb-0">
                                 {" "}
                                 <Link to="#" className="text-inherit">
-                                  Bakery &amp; Biscuits
+                                  Postres
                                 </Link>
                               </h5>
                             </div>
@@ -606,172 +572,7 @@ const Home = () => {
                               <h5 className="fs-6 mb-0">
                                 {" "}
                                 <Link to="#" className="text-inherit">
-                                  Instant Food
-                                </Link>
-                              </h5>
-                            </div>
-                          </div>
-                        </Zoom>
-                      </div>
-                      {/* col */}
-                      <div className="col-lg-2 col-md-4 col-6 fade-zoom">
-                        <Zoom>
-                          <div className="text-center mb-10">
-                            {/* img */}
-                            <Link to="#">
-                              <img
-                                src={teacoffeedrinks}
-                                alt="tea-coffee-drinks"
-                                className="card-image rounded-circle"
-                              />
-                            </Link>
-                            {/* text */}
-                            <div className="mt-4">
-                              <h5 className="fs-6 mb-0">
-                                <Link to="#" className="text-inherit">
-                                  Tea, Coffee &amp; Drinks
-                                </Link>
-                              </h5>
-                            </div>
-                          </div>
-                        </Zoom>
-                      </div>
-                      {/* col */}
-                      <div className="col-lg-2 col-md-4 col-6 fade-zoom">
-                        <Zoom>
-                          <div className="text-center mb-10">
-                            {/* img */}
-                            <Link to="#">
-                              <img
-                                src={colddrinksjuices}
-                                alt="cold-drinks-juices"
-                                className="card-image rounded-circle"
-                              />
-                            </Link>
-                            {/* text */}
-                            <div className="mt-4">
-                              <h5 className="fs-6 mb-0">
-                                <Link to="#" className="text-inherit">
-                                  Cold Drinks &amp; Juices
-                                </Link>
-                              </h5>
-                            </div>
-                          </div>
-                        </Zoom>
-                      </div>
-                      {/* col */}
-                      <div className="col-lg-2 col-md-4 col-6 fade-zoom">
-                        <Zoom>
-                          <div className="text-center mb-10">
-                            {/* img */}
-                            <Link to="#">
-                              <img
-                                src={chickenmeatfish}
-                                alt="chicken-meat-fish"
-                                className="card-image rounded-circle"
-                              />
-                            </Link>
-                            {/* text */}
-                            <div className="mt-4">
-                              <h5 className="fs-6 mb-0">
-                                <Link to="#" className="text-inherit">
-                                  Chicken, Meat &amp; Fish
-                                </Link>
-                              </h5>
-                            </div>
-                          </div>
-                        </Zoom>
-                      </div>
-                      {/* col */}
-                      <div className="col-lg-2 col-md-4 col-6 fade-zoom">
-                        {/* text */}
-                        <Zoom>
-                          <div className="text-center mb-10">
-                            {/* img */}
-                            <Link to="#">
-                              <img
-                                src={babycare}
-                                alt="baby-care"
-                                className="card-image rounded-circle"
-                              />
-                            </Link>
-                            {/* text */}
-                            <div className="mt-4">
-                              <h5 className="fs-6 mb-0">
-                                {" "}
-                                <Link to="#" className="text-inherit">
-                                  Baby Care
-                                </Link>
-                              </h5>
-                            </div>
-                          </div>
-                        </Zoom>
-                      </div>
-                      {/* col */}
-                      <div className="col-lg-2 col-md-4 col-6 fade-zoom">
-                        <Zoom>
-                          <div className="text-center mb-10">
-                            {/* img */}
-                            <Link to="#">
-                              <img
-                                src={cleaningessentials}
-                                alt="cleaning-essentials"
-                                className="card-image rounded-circle"
-                              />
-                            </Link>
-                            {/* img */}
-                            <div className="mt-4">
-                              <h5 className="fs-6 mb-0">
-                                {" "}
-                                <Link to="#" className="text-inherit">
-                                  Cleaning Essentials
-                                </Link>
-                              </h5>
-                            </div>
-                          </div>
-                        </Zoom>
-                      </div>
-                      {/* col */}
-                      <div className="col-lg-2 col-md-4 col-6 fade-zoom">
-                        <Zoom>
-                          <div className="text-center mb-10">
-                            {/* img */}
-                            <Link to="#">
-                              <img
-                                src={petcare}
-                                alt="pet-care"
-                                className="card-image rounded-circle"
-                              />
-                            </Link>
-                            {/* text */}
-                            <div className="mt-4">
-                              <h5 className="fs-6 mb-0">
-                                {" "}
-                                <Link to="#" className="text-inherit">
-                                  Pet Care
-                                </Link>
-                              </h5>
-                            </div>
-                          </div>
-                        </Zoom>
-                      </div>
-                      {/* col */}
-                      <div className="col-lg-2 col-md-4 col-6 fade-zoom">
-                        <Zoom>
-                          <div className="text-center mb-10">
-                            {/* img */}
-                            <Link to="#">
-                              <img
-                                src={attaricedal}
-                                alt="atta-rice-dal"
-                                className="card-image rounded-circle"
-                              />
-                            </Link>
-                            {/* text */}
-                            <div className="mt-4">
-                              <h5 className="fs-6 mb-0">
-                                <Link to="#" className="text-inherit">
-                                  Atta, Rice &amp; Dal
+                                  Saludable
                                 </Link>
                               </h5>
                             </div>
@@ -794,21 +595,20 @@ const Home = () => {
                           <div
                             className="py-10 px-8 rounded-3"
                             style={{
-                              background: `url(${grocerybanner}) no-repeat`,
+                              background: `url("/images/producto-predeterminado.svg") no-repeat`,
                               backgroundSize: "cover",
                               backgroundPosition: "center",
                             }}
                           >
                             <div>
                               <h3 className="fw-bold mb-1">
-                                Fruits &amp; Vegetables
+                                Sabores del campo
                               </h3>
                               <p className="mb-4">
-                                Get Upto <span className="fw-bold">30%</span>{" "}
-                                Off
+                                Ingredientes seleccionados
                               </p>
-                              <Link to="#!" className="btn btn-dark">
-                                Shop Now
+                              <Link to="/Shop" className="btn btn-antojo-primary">
+                                Ver productos
                               </Link>
                             </div>
                           </div>
@@ -821,21 +621,20 @@ const Home = () => {
                           <div
                             className="py-10 px-8 rounded-3"
                             style={{
-                              background: `url(${grocerybanner2}) no-repeat`,
+                              background: `url("/images/producto-predeterminado.svg") no-repeat`,
                               backgroundSize: "cover",
                               backgroundPosition: "center",
                             }}
                           >
                             <div>
                               <h3 className="fw-bold mb-1">
-                                Freshly Baked Buns
+                                Preparaciones artesanales
                               </h3>
                               <p className="mb-4">
-                                Get Upto <span className="fw-bold">25%</span>{" "}
-                                Off
+                                Sabor que recuerda a casa
                               </p>
-                              <Link to="#!" className="btn btn-dark">
-                                Shop Now
+                              <Link to="/Shop" className="btn btn-antojo-primary">
+                                Ver productos
                               </Link>
                             </div>
                           </div>
@@ -867,10 +666,9 @@ const Home = () => {
                         <div className="mb-6">
                           <div className="mb-7">
                             {/* heading */}
-                            <h1>Get the FreshCart app</h1>
+                            <h1>Antojo Casero</h1>
                             <h5 className="mb-0">
-                              We will send you a link, open it on your phone to
-                              download the app.
+                              Hecho en casa, con amor. Sabores que recuerdan a casa.
                             </h5>
                           </div>
                           <div className="mb-5">
@@ -915,7 +713,7 @@ const Home = () => {
           </div>
            
           <div className="col-6">
-            <button type="submit" className="btn btn-primary mb-3">Share app link</button>
+            <button type="submit" className="btn btn-antojo-primary mb-3">Share app link</button>
           </div>
         </form> */}
                           </div>
@@ -929,8 +727,8 @@ const Home = () => {
                                 <Link to="#!">
                                   {" "}
                                   <img
-                                    src={appstore}
-                                    alt="appstore"
+                                    src="/images/producto-predeterminado.svg"
+                                    alt="Antojo Casero App"
                                     style={{ width: 140 }}
                                   />
                                 </Link>
@@ -940,8 +738,8 @@ const Home = () => {
                                 <Link to="#!">
                                   {" "}
                                   <img
-                                    src={googleplay}
-                                    alt="googleplay"
+                                    src="/images/producto-predeterminado.svg"
+                                    alt="Antojo Casero Play"
                                     style={{ width: 140 }}
                                   />
                                 </Link>
@@ -974,8 +772,8 @@ const Home = () => {
                   <div className="row">
                     <div className="col-md-12 mb-6">
                       <div className="section-head text-center mt-8">
-                        <h3 className="h3style" data-title="Daily Best Sells">
-                          Daily Best Sells
+                        <h3 className="h3style" data-title="Productos destacados">
+                          Productos destacados
                         </h3>
                         <div className="wt-separator bg-primarys"></div>
                         <div className="wt-separator2 bg-primarys"></div>
@@ -995,13 +793,13 @@ const Home = () => {
                       >
                         <div>
                           <h3 className="fw-bold text-white">
-                            100% Organic Coffee Beans.
+                            Productos de Antojo Casero
                           </h3>
                           <p className="text-white">
-                            Get the best deal before close.
+                            Preparados con amor cada día.
                           </p>
-                          <Link to="#!" className="btn btn-primary">
-                            Shop Now{" "}
+                          <Link to="/Shop" className="btn btn-antojo-primary">
+                            Ver productos{" "}
                             <i className="feather-icon icon-arrow-right ms-1" />
                           </Link>
                         </div>
@@ -1018,9 +816,9 @@ const Home = () => {
                                     {" "}
                                     <Link to="#!">
                                       <img
-                                        src={product11}
+                                        src="/images/producto-predeterminado.svg"
                                         alt="Grocery Ecommerce Template"
-                                        className="mb-3 img-fluid"
+                                        className="mb-3 img-fluid predetermined-img"
                                       />
                                     </Link>
                                     <div className="card-product-action">
@@ -1034,7 +832,7 @@ const Home = () => {
                                           className="bi bi-eye"
                                           data-bs-toggle="tooltip"
                                           data-bs-html="true"
-                                          title="Quick View"
+                                          title="Vista rápida"
                                         />
                                       </Link>
                                       <Link
@@ -1042,7 +840,7 @@ const Home = () => {
                                         className="btn-action"
                                         data-bs-toggle="tooltip"
                                         data-bs-html="true"
-                                        title="Wishlist"
+                                        title="Favoritos"
                                       >
                                         <i className="bi bi-heart" />
                                       </Link>
@@ -1051,7 +849,7 @@ const Home = () => {
                                         className="btn-action"
                                         data-bs-toggle="tooltip"
                                         data-bs-html="true"
-                                        title="Compare"
+                                        title="Comparar"
                                       >
                                         <i className="bi bi-arrow-left-right" />
                                       </Link>
@@ -1062,7 +860,7 @@ const Home = () => {
                                       to="#!"
                                       className="text-decoration-none text-muted"
                                     >
-                                      <small>Fruits &amp; Vegetables</small>
+                                      <small>Postres</small>
                                     </Link>
                                   </div>
                                   <h2 className="fs-6">
@@ -1070,7 +868,7 @@ const Home = () => {
                                       to="#!"
                                       className="text-inherit text-decoration-none"
                                     >
-                                      Golden Pineapple
+                                      Bizcochuelo de naranja
                                     </Link>
                                   </h2>
                                   <div className="d-flex justify-content-between align-items-center mt-3">
@@ -1095,7 +893,7 @@ const Home = () => {
                                     </div>
                                   </div>
                                   <div className="d-grid mt-2">
-                                    <Link to="#!" className="btn btn-primary ">
+                                    <Link to="#!" className="btn btn-antojo-primary ">
                                       <svg
                                         xmlns="http://www.w3.org/2000/svg"
                                         width={16}
@@ -1111,7 +909,7 @@ const Home = () => {
                                         <line x1={12} y1={5} x2={12} y2={19} />
                                         <line x1={5} y1={12} x2={19} y2={12} />
                                       </svg>{" "}
-                                      Add to cart{" "}
+                                      Agregar al carrito{" "}
                                     </Link>
                                   </div>
                                   <div className="d-flex justify-content-start text-center mt-3">
@@ -1132,9 +930,9 @@ const Home = () => {
                                     {" "}
                                     <Link to="#!">
                                       <img
-                                        src={product12}
+                                        src="/images/producto-predeterminado.svg"
                                         alt="Grocery Ecommerce Template"
-                                        className="mb-3 img-fluid"
+                                        className="mb-3 img-fluid predetermined-img"
                                       />
                                     </Link>
                                     <div className="card-product-action">
@@ -1148,7 +946,7 @@ const Home = () => {
                                           className="bi bi-eye"
                                           data-bs-toggle="tooltip"
                                           data-bs-html="true"
-                                          title="Quick View"
+                                          title="Vista rápida"
                                         />
                                       </Link>
                                       <Link
@@ -1156,7 +954,7 @@ const Home = () => {
                                         className="btn-action"
                                         data-bs-toggle="tooltip"
                                         data-bs-html="true"
-                                        title="Wishlist"
+                                        title="Favoritos"
                                       >
                                         <i className="bi bi-heart" />
                                       </Link>
@@ -1165,7 +963,7 @@ const Home = () => {
                                         className="btn-action"
                                         data-bs-toggle="tooltip"
                                         data-bs-html="true"
-                                        title="Compare"
+                                        title="Comparar"
                                       >
                                         <i className="bi bi-arrow-left-right" />
                                       </Link>
@@ -1176,7 +974,7 @@ const Home = () => {
                                       to="#!"
                                       className="text-decoration-none text-muted"
                                     >
-                                      <small>Fruits &amp; Vegetables</small>
+                                      <small>Postres</small>
                                     </Link>
                                   </div>
                                   <h2 className="fs-6">
@@ -1184,7 +982,7 @@ const Home = () => {
                                       to="#!"
                                       className="text-inherit text-decoration-none"
                                     >
-                                      Golden Pineapple
+                                      Bizcochuelo de naranja
                                     </Link>
                                   </h2>
                                   <div className="d-flex justify-content-between align-items-center mt-3">
@@ -1209,7 +1007,7 @@ const Home = () => {
                                     </div>
                                   </div>
                                   <div className="d-grid mt-2">
-                                    <Link to="#!" className="btn btn-primary ">
+                                    <Link to="#!" className="btn btn-antojo-primary ">
                                       <svg
                                         xmlns="http://www.w3.org/2000/svg"
                                         width={16}
@@ -1225,7 +1023,7 @@ const Home = () => {
                                         <line x1={12} y1={5} x2={12} y2={19} />
                                         <line x1={5} y1={12} x2={19} y2={12} />
                                       </svg>{" "}
-                                      Add to cart{" "}
+                                      Agregar al carrito{" "}
                                     </Link>
                                   </div>
                                   <div className="d-flex justify-content-start text-center mt-3">
@@ -1246,9 +1044,9 @@ const Home = () => {
                                     {" "}
                                     <Link to="#!">
                                       <img
-                                        src={product13}
+                                        src="/images/producto-predeterminado.svg"
                                         alt="Grocery Ecommerce Template"
-                                        className="mb-3 img-fluid"
+                                        className="mb-3 img-fluid predetermined-img"
                                       />
                                     </Link>
                                     <div className="card-product-action">
@@ -1262,7 +1060,7 @@ const Home = () => {
                                           className="bi bi-eye"
                                           data-bs-toggle="tooltip"
                                           data-bs-html="true"
-                                          title="Quick View"
+                                          title="Vista rápida"
                                         />
                                       </Link>
                                       <Link
@@ -1270,7 +1068,7 @@ const Home = () => {
                                         className="btn-action"
                                         data-bs-toggle="tooltip"
                                         data-bs-html="true"
-                                        title="Wishlist"
+                                        title="Favoritos"
                                       >
                                         <i className="bi bi-heart" />
                                       </Link>
@@ -1279,7 +1077,7 @@ const Home = () => {
                                         className="btn-action"
                                         data-bs-toggle="tooltip"
                                         data-bs-html="true"
-                                        title="Compare"
+                                        title="Comparar"
                                       >
                                         <i className="bi bi-arrow-left-right" />
                                       </Link>
@@ -1290,7 +1088,7 @@ const Home = () => {
                                       to="#!"
                                       className="text-decoration-none text-muted"
                                     >
-                                      <small>Fruits &amp; Vegetables</small>
+                                      <small>Postres</small>
                                     </Link>
                                   </div>
                                   <h2 className="fs-6">
@@ -1298,7 +1096,7 @@ const Home = () => {
                                       to="#!"
                                       className="text-inherit text-decoration-none"
                                     >
-                                      Golden Pineapple
+                                      Bizcochuelo de naranja
                                     </Link>
                                   </h2>
                                   <div className="d-flex justify-content-between align-items-center mt-3">
@@ -1323,7 +1121,7 @@ const Home = () => {
                                     </div>
                                   </div>
                                   <div className="d-grid mt-2">
-                                    <Link to="#!" className="btn btn-primary ">
+                                    <Link to="#!" className="btn btn-antojo-primary ">
                                       <svg
                                         xmlns="http://www.w3.org/2000/svg"
                                         width={16}
@@ -1339,7 +1137,7 @@ const Home = () => {
                                         <line x1={12} y1={5} x2={12} y2={19} />
                                         <line x1={5} y1={12} x2={19} y2={12} />
                                       </svg>{" "}
-                                      Add to cart{" "}
+                                      Agregar al carrito{" "}
                                     </Link>
                                   </div>
                                   <div className="d-flex justify-content-start text-center mt-3">
@@ -1360,9 +1158,9 @@ const Home = () => {
                                     {" "}
                                     <Link to="#!">
                                       <img
-                                        src={product13}
+                                        src="/images/producto-predeterminado.svg"
                                         alt="Grocery Ecommerce Template"
-                                        className="mb-3 img-fluid"
+                                        className="mb-3 img-fluid predetermined-img"
                                       />
                                     </Link>
                                     <div className="card-product-action">
@@ -1376,7 +1174,7 @@ const Home = () => {
                                           className="bi bi-eye"
                                           data-bs-toggle="tooltip"
                                           data-bs-html="true"
-                                          title="Quick View"
+                                          title="Vista rápida"
                                         />
                                       </Link>
                                       <Link
@@ -1384,7 +1182,7 @@ const Home = () => {
                                         className="btn-action"
                                         data-bs-toggle="tooltip"
                                         data-bs-html="true"
-                                        title="Wishlist"
+                                        title="Favoritos"
                                       >
                                         <i className="bi bi-heart" />
                                       </Link>
@@ -1393,7 +1191,7 @@ const Home = () => {
                                         className="btn-action"
                                         data-bs-toggle="tooltip"
                                         data-bs-html="true"
-                                        title="Compare"
+                                        title="Comparar"
                                       >
                                         <i className="bi bi-arrow-left-right" />
                                       </Link>
@@ -1404,7 +1202,7 @@ const Home = () => {
                                       to="#!"
                                       className="text-decoration-none text-muted"
                                     >
-                                      <small>Fruits &amp; Vegetables</small>
+                                      <small>Postres</small>
                                     </Link>
                                   </div>
                                   <h2 className="fs-6">
@@ -1412,7 +1210,7 @@ const Home = () => {
                                       to="#!"
                                       className="text-inherit text-decoration-none"
                                     >
-                                      Golden Pineapple
+                                      Bizcochuelo de naranja
                                     </Link>
                                   </h2>
                                   <div className="d-flex justify-content-between align-items-center mt-3">
@@ -1437,7 +1235,7 @@ const Home = () => {
                                     </div>
                                   </div>
                                   <div className="d-grid mt-2">
-                                    <Link to="#!" className="btn btn-primary ">
+                                    <Link to="#!" className="btn btn-antojo-primary ">
                                       <svg
                                         xmlns="http://www.w3.org/2000/svg"
                                         width={16}
@@ -1453,7 +1251,7 @@ const Home = () => {
                                         <line x1={12} y1={5} x2={12} y2={19} />
                                         <line x1={5} y1={12} x2={19} y2={12} />
                                       </svg>{" "}
-                                      Add to cart{" "}
+                                      Agregar al carrito{" "}
                                     </Link>
                                   </div>
                                   <div className="d-flex justify-content-start text-center mt-3">
@@ -1490,7 +1288,7 @@ const Home = () => {
                               </div>
                             </div>
                             <div className="icon-content">
-                              <h3 className="h5 mb-3">Easy Returns</h3>
+                              <h3 className="h5 mb-3">Pedidos fáciles</h3>
                               <p>
                                 Not satisfied with a product? Return it at the
                                 doorstep &amp; get a refund within hours. No
@@ -1512,10 +1310,10 @@ const Home = () => {
                               </div>
                             </div>
                             <div className="icon-content">
-                              <h3 className="h5 mb-3">Wide Assortment</h3>
+                              <h3 className="h5 mb-3">Ingredientes seleccionados</h3>
                               <p>
                                 Choose from 5000+ products across food, personal
-                                care, household, bakery, veg and non-veg &amp;
+                                Dulce, Salado, Bebidas, Postres y Saludable
                                 other categories.
                               </p>
                             </div>
@@ -1534,7 +1332,7 @@ const Home = () => {
                             </div>
                             <div className="icon-content">
                               <h3 className="h5 mb-3">
-                                Best Prices &amp; Offers
+                                Sabor que recuerda a casa
                               </h3>
                               <p>
                                 Cheaper prices than your local supermarket,
@@ -1557,10 +1355,10 @@ const Home = () => {
                             </div>
                             <div className="icon-content">
                               {/* <h4 className="wt-tilte">Reports</h4> */}
-                              <h3 className="h5 mb-3">10 minute grocery now</h3>
+                              <h3 className="h5 mb-3">Preparación casera</h3>
                               <p>
                                 Get your order delivered to your doorstep at the
-                                earliest from FreshCart pickup
+                                recogida en Antojo Casero
                                 <p> stores near you.</p>
                               </p>
                             </div>
@@ -1583,8 +1381,8 @@ const Home = () => {
       <Link to="#" className="text-decoration-none text-inherit">
         <div className="card card-product mb-4">
           <div className="card-body text-center py-8">
-            <img src={product6} alt="Grocery Ecommerce Template" className="mb-3 style={{paddingLeft:'40px'}} " />
-            <div>Dairy, Bread &amp; Eggs</div>
+            <img src="/images/producto-predeterminado.svg" alt="Grocery Ecommerce Template" className="mb-3 style={{paddingLeft:'40px'}}  predetermined-img" />
+            <div>Dulce</div>
           </div>
         </div>
      </Link>
@@ -1595,7 +1393,7 @@ const Home = () => {
     <Link to="#" className="text-decoration-none text-inherit">
         <div className="card card-product mb-4">
           <div className="card-body text-center py-8">
-            <img src={product9} alt="Grocery Ecommerce Template" className="mb-3"style={{paddingLeft:'40px'}} />
+            <img src="/images/producto-predeterminado.svg" alt="Grocery Ecommerce Template" className="mb-3 predetermined-img"style={{paddingLeft:'40px'}} />
             <div>Snack &amp; Munchies</div>
           </div>
         </div>
@@ -1606,8 +1404,8 @@ const Home = () => {
        <Link to="#" className="text-decoration-none text-inherit">
         <div className="card card-product mb-4">
           <div className="card-body text-center py-8">
-            <img src={product3} alt="Grocery Ecommerce Template" className="mb-3"style={{paddingLeft:'40px'}} />
-            <div>Bakery &amp; Biscuits</div>
+            <img src="/images/producto-predeterminado.svg" alt="Grocery Ecommerce Template" className="mb-3 predetermined-img"style={{paddingLeft:'40px'}} />
+            <div>Postres</div>
           </div>
         </div>
      </Link></div>
@@ -1617,7 +1415,7 @@ const Home = () => {
     <Link to="#" className="text-decoration-none text-inherit">
         <div className="card card-product mb-4">
           <div className="card-body text-center py-8">
-            <img src={product7} alt="Grocery Ecommerce Template " className="mb-3 " style={{paddingLeft:'40px'}} />
+            <img src="/images/producto-predeterminado.svg" alt="Grocery Ecommerce Template " className="mb-3  predetermined-img" style={{paddingLeft:'40px'}} />
             <div>Instant Food</div>
           </div>
         </div>
@@ -1628,7 +1426,7 @@ const Home = () => {
     <Link to="#" className="text-decoration-none text-inherit">
         <div className="card card-product mb-4">
           <div className="card-body text-center py-8">
-            <img src={product10} alt="Grocery Ecommerce Template" className="mb-3"style={{paddingLeft:'40px'}} />
+            <img src="/images/producto-predeterminado.svg" alt="Grocery Ecommerce Template" className="mb-3 predetermined-img"style={{paddingLeft:'40px'}} />
             <div>Tea, Coffee &amp; Drinks</div>
           </div>
         </div>
@@ -1639,7 +1437,7 @@ const Home = () => {
       <Link to="#" className="text-decoration-none text-inherit">
         <div className="card card-product mb-4">
           <div className="card-body text-center py-8">
-            <img src={product2} alt="Grocery Ecommerce Template" className="mb-3" style={{paddingLeft:'40px'}}/>
+            <img src="/images/producto-predeterminado.svg" alt="Grocery Ecommerce Template" className="mb-3 predetermined-img" style={{paddingLeft:'40px'}}/>
             <div>Atta, Rice &amp; Dal</div>
           </div>
         </div>
@@ -1650,7 +1448,7 @@ const Home = () => {
        <Link to="#" className="text-decoration-none text-inherit">
         <div className="card card-product mb-4">
           <div className="card-body text-center py-8">
-            <img src={product1} alt="Grocery Ecommerce Template" className="mb-3" style={{paddingLeft:'40px'}}/>
+            <img src="/images/producto-predeterminado.svg" alt="Grocery Ecommerce Template" className="mb-3 predetermined-img" style={{paddingLeft:'40px'}}/>
             <div>Baby Care</div>
           </div>
         </div>
@@ -1661,7 +1459,7 @@ const Home = () => {
     <Link to="#" className="text-decoration-none text-inherit">
         <div className="card card-product mb-4">
           <div className="card-body text-center py-8">
-            <img src={product4} alt="Grocery Ecommerce Template" className="mb-3" style={{paddingLeft:'40px'}}/>
+            <img src="/images/producto-predeterminado.svg" alt="Grocery Ecommerce Template" className="mb-3 predetermined-img" style={{paddingLeft:'40px'}}/>
             <div>Chicken, Meat &amp; Fish</div>
           </div>
         </div>
@@ -1672,7 +1470,7 @@ const Home = () => {
     <Link to="#" className="text-decoration-none text-inherit">
         <div className="card card-product mb-4">
           <div className="card-body text-center py-8">
-            <img src={product5} alt="Grocery Ecommerce Template" className="mb-3" style={{paddingLeft:'40px'}}/>
+            <img src="/images/producto-predeterminado.svg" alt="Grocery Ecommerce Template" className="mb-3 predetermined-img" style={{paddingLeft:'40px'}}/>
             <div>Cleaning Essentials</div>
           </div>
         </div>
@@ -1683,7 +1481,7 @@ const Home = () => {
       <Link to="#" className="text-decoration-none text-inherit">
         <div className="card card-product mb-4">
           <div className="card-body text-center py-8">
-            <img src={product8} alt="Grocery Ecommerce Template" className="mb-3" style={{paddingLeft:'40px'}}/>
+            <img src="/images/producto-predeterminado.svg" alt="Grocery Ecommerce Template" className="mb-3 predetermined-img" style={{paddingLeft:'40px'}}/>
             <div>Pet Care</div>
           </div>
         </div>
@@ -1693,9 +1491,9 @@ const Home = () => {
                   <div className="m-1">
                     <div className="partner-list">
                       <img
-                        src={product1}
+                        src="/images/producto-predeterminado.svg"
                         style={{ objectFit: "cover" }}
-                        className="img-fluid "
+                        className="img-fluid  predetermined-img"
                         alt="product"
                       />
                       <h6 class="card-title partner">
@@ -1706,9 +1504,9 @@ const Home = () => {
                   <div className="m-1">
                     <div className="partner-list">
                       <img
-                        src={product2}
+                        src="/images/producto-predeterminado.svg"
                         style={{ objectFit: "cover" }}
-                        className="img-fluid"
+                        className="img-fluid predetermined-img"
                         alt="product"
                       />
                        <h6 class="card-title">
@@ -1719,22 +1517,22 @@ const Home = () => {
                   <div className="m-1">
                     <div className="partner-list">
                       <img
-                        src={product3}
+                        src="/images/producto-predeterminado.svg"
                         style={{ objectFit: "cover" }}
-                        className="img-fluid"
+                        className="img-fluid predetermined-img"
                         alt="product"
                       />
                        <h6 class="card-title">
-                       <div>Bakery &amp; Biscuits</div>
+                       <div>Postres</div>
                       </h6>
                     </div>
                   </div>
                   <div className="m-1">
                     <div className="partner-list">
                       <img
-                        src={product4}
+                        src="/images/producto-predeterminado.svg"
                         style={{ objectFit: "cover" }}
-                        className="img-fluid"
+                        className="img-fluid predetermined-img"
                         alt="product"
                       />
                        <h6 class="card-title">
@@ -1745,9 +1543,9 @@ const Home = () => {
                   <div className="m-1">
                     <div className="partner-list">
                       <img
-                        src={product5}
+                        src="/images/producto-predeterminado.svg"
                         style={{ objectFit: "cover" }}
-                        className="img-fluid"
+                        className="img-fluid predetermined-img"
                         alt="product"
                       />
                        <h6 class="card-title">
@@ -1758,22 +1556,22 @@ const Home = () => {
                   <div className="m-1">
                     <div className="partner-list">
                       <img
-                        src={product6}
+                        src="/images/producto-predeterminado.svg"
                         style={{ objectFit: "cover" }}
-                        className="img-fluid"
+                        className="img-fluid predetermined-img"
                         alt="product"
                       />
                        <h6 class="card-title">
-                       <div>Dairy, Bread &amp; Eggs</div>
+                       <div>Dulce</div>
                       </h6>
                     </div>
                   </div>
                   <div className="m-1">
                     <div className="partner-list">
                       <img
-                        src={product7}
+                        src="/images/producto-predeterminado.svg"
                         style={{ objectFit: "cover" }}
-                        className="img-fluid"
+                        className="img-fluid predetermined-img"
                         alt="product"
                       />
                        <h6 class="card-title">
@@ -1784,9 +1582,9 @@ const Home = () => {
                   <div className="m-1">
                     <div className="partner-list">
                       <img
-                        src={product8}
+                        src="/images/producto-predeterminado.svg"
                         style={{ objectFit: "cover" }}
-                        className="img-fluid"
+                        className="img-fluid predetermined-img"
                         alt="product"
                       />
                        <h6 class="card-title">
@@ -1797,9 +1595,9 @@ const Home = () => {
                   <div className="m-1">
                     <div className="partner-list">
                       <img
-                        src={product9}
+                        src="/images/producto-predeterminado.svg"
                         style={{ objectFit: "cover" }}
-                        className="img-fluid"
+                        className="img-fluid predetermined-img"
                         alt="product"
                       />
                        <h6 class="card-title">
@@ -1810,9 +1608,9 @@ const Home = () => {
                   <div className="m-1">
                     <div className="partner-list">
                       <img
-                        src={product10}
+                        src="/images/producto-predeterminado.svg"
                         style={{ objectFit: "cover" }}
-                        className="img-fluid"
+                        className="img-fluid predetermined-img"
                         alt="product"
                       />
                        <h6 class="card-title">

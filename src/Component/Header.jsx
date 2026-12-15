@@ -1,11 +1,7 @@
 import React, { useState } from "react";
-import Grocerylogo from "../images/Grocerylogo.png";
+import formatGuarani from "../utils/currency";
 import menubanner from "../images/menu-banner.jpg";
-import productimage1 from '../images/product-img-1.jpg'
-import productimage2 from '../images/product-img-2.jpg'
-import productimage3 from '../images/product-img-3.jpg'
-import productimage4 from '../images/product-img-4.jpg'
-import productimage5 from '../images/product-img-5.jpg'
+
 import { Link } from "react-router-dom";
 
 const Header = () => {
@@ -25,7 +21,7 @@ const Header = () => {
             <div className="container">
               <div className="row">
                 <div className="col-md-10 col-12 d-flex " style={{ alignItems: 'center' }}>
-                  <span> Super Value Deals - Save more with coupons</span>
+                  <span> Hecho en casa, con amor</span>
                 </div>
                 <div className="col-md-2 col-xxl-1 text-end d-none d-lg-block" style={{ marginLeft: '20px' }}>
                   <div className="list-inline">
@@ -48,7 +44,7 @@ const Header = () => {
                         >
                           <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
                         </svg>
-                        <span className="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-success">
+                        <span className="position-absolute top-0 start-100 translate-middle badge rounded-pill badge-oferta">
                           5
                           <span className="visually-hidden">
                             unread messages
@@ -105,7 +101,7 @@ const Header = () => {
                           <line x1={3} y1={6} x2={21} y2={6} />
                           <path d="M16 10a4 4 0 0 1-8 0" />
                         </svg>
-                        <span className="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-success">
+                        <span className="position-absolute top-0 start-100 translate-middle badge rounded-pill badge-oferta">
                           1
                           <span className="visually-hidden">
                             unread messages
@@ -129,7 +125,7 @@ const Header = () => {
                 style={{ width: "100%" }}
                 list="datalistOptions"
                 id="exampleDataList"
-                placeholder="Type to search..."
+                placeholder="Buscar productos caseros…"
               />
             </div>
             <div className="col-4 col-sm-4 col-lg-3 py-2 d-flex" style={{ justifyContent: 'center' }}>
@@ -160,7 +156,7 @@ const Header = () => {
                     >
                       <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
                     </svg>
-                    <span className="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-success">
+                    <span className="position-absolute top-0 start-100 translate-middle badge rounded-pill badge-oferta">
                       5<span className="visually-hidden">unread messages</span>
                     </span>
                   </Link>
@@ -214,7 +210,7 @@ const Header = () => {
                       <line x1={3} y1={6} x2={21} y2={6} />
                       <path d="M16 10a4 4 0 0 1-8 0" />
                     </svg>
-                    <span className="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-success">
+                    <span className="position-absolute top-0 start-100 translate-middle badge rounded-pill badge-oferta">
                       1<span className="visually-hidden">unread messages</span>
                     </span>
                   </Link>
@@ -226,18 +222,20 @@ const Header = () => {
       </>
       <nav className="navbar navbar-expand-lg navbar-light sticky-top">
         <div className="container">
-          <Link className="navbar-brand" to="/Grocery-react/">
+          <Link className="navbar-brand" to="/">
             <img
-              src={Grocerylogo}
-              style={{ width: 200, marginBottom: 10, marginLeft: "-15px" }}
-              alt="eCommerce HTML Template"
+              src="/images/antojo-casero-logo-oficial.png"
+              alt="Antojo Casero"
+              className="antojo-logo-header"
+              loading="eager"
+              decoding="async"
             />
           </Link>
           <input
             className="form-control responsivesearch "
             list="datalistOptions"
             id="exampleDataList"
-            placeholder="Type to search..."
+            placeholder="Buscar productos caseros…"
             fdprocessedid="9icrif"
             style={{ width: "35%" }}
           />
@@ -291,39 +289,33 @@ const Header = () => {
                     <rect x="3" y="14" width="7" height="7"></rect>
                   </svg>
                 </span>{" "}
-                All Departments
+                Todas las categorías
               </Link>
               <div
                 className="dropdown-menu sm-menu"
                 aria-labelledby="navbarDropdown"
               >
                 <Link className="dropdown-item" to="/Shop">
-                  Dairy, Bread &amp; Eggs
+                  Dulce
                 </Link>
                 <Link className="dropdown-item" to="/Shop">
-                  Snacks &amp; Munchies
+                  Salado
                 </Link>
                 <Link className="dropdown-item" to="/Shop">
-                  Fruits &amp; Vegetables
+                  Bebidas
                 </Link>
                 <Link className="dropdown-item" to="/Shop">
-                  Cold Drinks &amp; Juices
+                  Postres
                 </Link>
                 <Link className="dropdown-item" to="/Shop">
-                  Breakfast &amp; Instant Food
-                </Link>
-                <Link className="dropdown-item" to="/Shop">
-                  Bakery &amp; Biscuits
-                </Link>
-                <Link className="dropdown-item" to="/Shop">
-                  Chicken, Meat &amp; Fish
+                  Saludable
                 </Link>
               </div>
             </li>
           </li>
           <li className="nav-item">
-            <Link className="nav-link" to="/Grocery-react/">
-              Home
+            <Link className="nav-link" to="/">
+              Inicio
             </Link>
           </li>
           <li className="nav-item dmenu dropdown">
@@ -336,7 +328,7 @@ const Header = () => {
               aria-haspopup="true"
               aria-expanded="false"
             >
-              About
+              Nosotros
             </Link>
             <div
               className="dropdown-menu sm-menu"
@@ -345,20 +337,14 @@ const Header = () => {
               <Link class="dropdown-item" to="/Blog">
                 Blog
               </Link>
-              {/* <Link className="dropdown-item" to="pages/blog-single.html">
-                    Blog Single
-                  </Link> */}
               <Link className="dropdown-item" to="/BlogCategory">
-                Blog Category
+                Blog Categoría
               </Link>
               <Link className="dropdown-item" to="/AboutUs">
-                About us
+                Sobre nosotros
               </Link>
-              {/* <Link className="dropdown-item" to="pages/404error.html">
-                    404 Error
-                  </Link> */}
               <Link className="dropdown-item" to="/Contact">
-                Contact
+                Contacto
               </Link>
             </div>
           </li>
@@ -373,23 +359,23 @@ const Header = () => {
               aria-haspopup="true"
               aria-expanded="false"
             >
-              Shop
+              Productos
             </Link>
             <div
               className="dropdown-menu sm-menu"
               aria-labelledby="navbarDropdown"
             >
               <Link className="dropdown-item" to="/Shop">
-                Shop
+                Productos
               </Link>
               <Link className="dropdown-item" to="/ShopWishList">
-                Shop Wishlist
+                Favoritos
               </Link>
               <Link className="dropdown-item" to="/ShopCart">
-                Shop Cart
+                Carrito
               </Link>
               <Link className="dropdown-item" to="/ShopCheckOut">
-                Shop Checkout
+                Finalizar compra
               </Link>
             </div>
           </li>
@@ -404,20 +390,23 @@ const Header = () => {
               aria-haspopup="true"
               aria-expanded="false"
             >
-              Stores
+              Mi cuenta
             </Link>
             <div
               className="dropdown-menu sm-menu"
               aria-labelledby="navbarDropdown"
             >
-              <Link className="dropdown-item" to="/StoreList">
-                Store List
+              <Link className="dropdown-item" to="/MyAccountOrder">
+                Mis pedidos
               </Link>
-              {/* <Link className="dropdown-item" to="pages/store-grid.html">
-                    Store Grid
-                  </Link> */}
-              <Link className="dropdown-item" to="/SingleShop">
-                Single Store
+              <Link className="dropdown-item" to="/MyAccountSetting">
+                Configuración
+              </Link>
+              <Link className="dropdown-item" to="/MyAccountAddress">
+                Direcciones
+              </Link>
+              <Link className="dropdown-item" to="/MyAccountSignIn">
+                Cerrar sesión
               </Link>
             </div>
           </li>
@@ -482,7 +471,7 @@ const Header = () => {
                 <div className="col-sm-6 col-lg-3 border-right mb-4">
                   <div>
                     <h6 className="text-primary ps-3">
-                      Dairy, Bread &amp; Eggs
+                      Dulce
                     </h6>
                     <Link className="dropdown-item" to="/Shop">
                       Butter
@@ -497,7 +486,7 @@ const Header = () => {
                       Eggs
                     </Link>
                     <Link className="dropdown-item" to="/Shop">
-                      Buns &amp; Bakery
+                      Postres
                     </Link>
                     <Link className="dropdown-item" to="/Shop">
                       Cheese
@@ -506,7 +495,7 @@ const Header = () => {
                       Condensed Milk
                     </Link>
                     <Link className="dropdown-item" to="/Shop">
-                      Dairy Products
+                      Lácteos
                     </Link>
                   </div>
                 </div>
@@ -523,11 +512,11 @@ const Header = () => {
                       Noodles, Pasta &amp; Soup
                     </Link>
                     <Link className="dropdown-item" to="/Shop">
-                      Frozen Veg Snacks
+                      Snacks
                     </Link>
                     <Link className="dropdown-item" to="/Shop">
                       {" "}
-                      Frozen Non-Veg Snacks
+                      Salado
                     </Link>
                     <Link className="dropdown-item" to="/Shop">
                       {" "}
@@ -597,7 +586,7 @@ const Header = () => {
                         to="/Shop"
                         className="btn btn-primary btn-sm mt-3"
                       >
-                        Shop Now
+                        Ver productos
                       </Link>
                     </div>
                   </div>
@@ -783,9 +772,9 @@ const Header = () => {
                   <div className="row align-items-center">
                     <div className="col-2">
                       <img
-                        src={productimage1}
+                        src="/images/producto-predeterminado.svg"
                         alt="Ecommerce"
-                        className="img-fluid"
+                        className="img-fluid predetermined-img"
                       />
                     </div>
                     <div className="col-5">
@@ -853,9 +842,9 @@ const Header = () => {
                   <div className="row row align-items-center">
                     <div className="col-2">
                       <img
-                        src={productimage2}
+                        src="/images/producto-predeterminado.svg"
                         alt="Ecommerce"
-                        className="img-fluid"
+                        className="img-fluid predetermined-img"
                       />
                     </div>
                     <div className="col-5">
@@ -926,9 +915,9 @@ const Header = () => {
                   <div className="row row align-items-center">
                     <div className="col-2">
                       <img
-                        src={productimage3}
+                        src="/images/producto-predeterminado.svg"
                         alt="Ecommerce"
-                        className="img-fluid"
+                        className="img-fluid predetermined-img"
                       />
                     </div>
                     <div className="col-5">
@@ -999,9 +988,9 @@ const Header = () => {
                   <div className="row row align-items-center">
                     <div className="col-2">
                       <img
-                        src={productimage4}
+                        src="/images/producto-predeterminado.svg"
                         alt="Ecommerce"
-                        className="img-fluid"
+                        className="img-fluid predetermined-img"
                       />
                     </div>
                     <div className="col-5">
@@ -1072,9 +1061,9 @@ const Header = () => {
                   <div className="row row align-items-center">
                     <div className="col-2">
                       <img
-                        src={productimage5}
+                        src="/images/producto-predeterminado.svg"
                         alt="Ecommerce"
-                        className="img-fluid"
+                        className="img-fluid predetermined-img"
                       />
                     </div>
                     <div className="col-5">
@@ -1151,7 +1140,7 @@ const Header = () => {
                 type="submit"
               >
                 {" "}
-                Go to Checkout <span className="fw-bold">$120.00</span>
+                Finalizar compra <span className="fw-bold">{formatGuarani(120000)}</span>
               </button>
             </div>
           </div>

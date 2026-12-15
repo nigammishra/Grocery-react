@@ -1,11 +1,7 @@
 import React, { useEffect, useState } from "react";
+import formatGuarani from "../../utils/currency";
 import { Link } from "react-router-dom";
 import '@fortawesome/fontawesome-free/css/all.min.css';
-import productimage15 from '../../images/product-img-15.jpg'
-import productimage16 from '../../images/product-img-16.jpg'
-import productimage17 from '../../images/product-img-17.jpg'
-import productimage18 from '../../images/product-img-18.jpg'
-import productimage19 from '../../images/product-img-19.jpg'
 import { MagnifyingGlass } from 'react-loader-spinner'
 import ScrollToTop from "../ScrollToTop";
 
@@ -25,7 +21,7 @@ const ShopWishList = () => {
       <div>
       {loaderStatus ? (
         <div className="loader-container">
-          {/* <PulseLoader loading={loaderStatus} size={50} color="#0aad0a" /> */}
+          {/* <PulseLoader loading={loaderStatus} size={50} color="#D96800" /> */}
           <MagnifyingGlass
   visible={true}
   height="100"
@@ -34,7 +30,7 @@ const ShopWishList = () => {
   wrapperStyle={{}}
   wrapperclassName="magnifying-glass-wrapper"
   glassColor="#c0efff"
-  color="#0aad0a"
+  color="#D96800"
   />
         </div>
       ) : (
@@ -51,8 +47,8 @@ const ShopWishList = () => {
               <div className="offset-lg-1 col-lg-10">
                 <div className="mb-8">
                   {/* heading */}
-                  <h1 className="mb-1">My Wishlist</h1>
-                  <p>There are 5 products in this wishlist.</p>
+                  <h1 className="mb-1">Mis favoritos</h1>
+                  <p>Tenés 5 productos en tus favoritos.</p>
                 </div>
                 <div>
                   {/* table */}
@@ -78,11 +74,11 @@ const ShopWishList = () => {
                             </div>
                           </th>
                           <th />
-                          <th>Product</th>
-                          <th>Amount</th>
-                          <th>Status</th>
-                          <th>Actions</th>
-                          <th>Remove</th>
+                          <th>Producto</th>
+                          <th>Precio</th>
+                          <th>Estado</th>
+                          <th>Acción</th>
+                          <th>Eliminar</th>
                         </tr>
                       </thead>
                       <tbody>
@@ -107,9 +103,9 @@ const ShopWishList = () => {
                           <td className="align-middle">
                             <Link to="#">
                               <img
-                                src={productimage18}
-                                className="img-fluid icon-shape icon-xxl"
-                                alt="product"
+                                src="/images/producto-predeterminado.svg"
+                                className="img-fluid icon-shape icon-xxl predetermined-img"
+                                alt="Producto Antojo Casero"
                               />
                             </Link>
                           </td>
@@ -117,19 +113,19 @@ const ShopWishList = () => {
                             <div>
                               <h5 className="fs-6 mb-0">
                                 <Link to="#" className="text-inherit">
-                                  Organic Banana
+                                  Empanada casera de carne
                                 </Link>
                               </h5>
-                              <small>$.98 / lb</small>
+                              <small>Unidad</small>
                             </div>
                           </td>
-                          <td className="align-middle">$35.00</td>
+                          <td className="align-middle">{formatGuarani(35000)}</td>
                           <td className="align-middle">
-                            <span className="badge bg-success">In Stock</span>
+                            <span className="badge badge-disponible">Disponible</span>
                           </td>
                           <td className="align-middle">
-                            <div className="btn btn-primary btn-sm">
-                              Add to Cart
+                            <div className="btn btn-antojo-primary btn-sm">
+                              Agregar al carrito
                             </div>
                           </td>
                           <td className="align-middle text-center">
@@ -165,8 +161,8 @@ const ShopWishList = () => {
                           <td className="align-middle">
                             <Link to="#">
                               <img
-                                src={productimage17}
-                                className="img-fluid icon-shape icon-xxl"
+                                src="/images/producto-predeterminado.svg"
+                                className="img-fluid icon-shape icon-xxl predetermined-img"
                                 alt="product"
                               />
                             </Link>
@@ -188,7 +184,7 @@ const ShopWishList = () => {
                             </span>
                           </td>
                           <td className="align-middle">
-                            <div className="btn btn-dark btn-sm">
+                            <div className="btn btn-antojo-primary btn-sm">
                               Contact us
                             </div>
                           </td>
@@ -225,8 +221,8 @@ const ShopWishList = () => {
                           <td className="align-middle">
                             <Link to="#">
                               <img
-                                src={productimage16}
-                                className="img-fluid icon-shape icon-xxl"
+                                src="/images/producto-predeterminado.svg"
+                                className="img-fluid icon-shape icon-xxl predetermined-img"
                                 alt="product"
                               />
                             </Link>
@@ -243,10 +239,10 @@ const ShopWishList = () => {
                           </td>
                           <td className="align-middle">$35.00</td>
                           <td className="align-middle">
-                            <span className="badge bg-success">In Stock</span>
+                            <span className="badge badge-disponible">In Stock</span>
                           </td>
                           <td className="align-middle">
-                            <div className="btn btn-primary btn-sm">
+                            <div className="btn btn-antojo-primary btn-sm">
                               Add to Cart
                             </div>
                           </td>
@@ -283,8 +279,8 @@ const ShopWishList = () => {
                           <td className="align-middle">
                             <Link to="#">
                               <img
-                                src={productimage19}
-                                className="img-fluid icon-shape icon-xxl"
+                                src="/images/producto-predeterminado.svg"
+                                className="img-fluid icon-shape icon-xxl predetermined-img"
                                 alt="product"
                               />
                             </Link>
@@ -301,10 +297,10 @@ const ShopWishList = () => {
                           </td>
                           <td className="align-middle">$29.00</td>
                           <td className="align-middle">
-                            <span className="badge bg-success">In Stock</span>
+                            <span className="badge badge-disponible">In Stock</span>
                           </td>
                           <td className="align-middle">
-                            <div className="btn btn-primary btn-sm">
+                            <div className="btn btn-antojo-primary btn-sm">
                               Add to Cart
                             </div>
                           </td>
@@ -341,8 +337,8 @@ const ShopWishList = () => {
                           <td className="align-middle">
                             <Link to="#">
                               <img
-                                src={productimage15}
-                                className="img-fluid icon-shape icon-xxl"
+                                src="/images/producto-predeterminado.svg"
+                                className="img-fluid icon-shape icon-xxl predetermined-img"
                                 alt="product"
                               />
                             </Link>
@@ -359,10 +355,10 @@ const ShopWishList = () => {
                           </td>
                           <td className="align-middle">$70.00</td>
                           <td className="align-middle">
-                            <span className="badge bg-success">In Stock</span>
+                            <span className="badge badge-disponible">In Stock</span>
                           </td>
                           <td className="align-middle">
-                            <div className="btn btn-primary btn-sm">
+                            <div className="btn btn-antojo-primary btn-sm">
                               Add to Cart
                             </div>
                           </td>

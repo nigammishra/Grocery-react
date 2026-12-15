@@ -3,13 +3,7 @@ import { Link } from "react-router-dom";
 import "@fortawesome/fontawesome-free/css/all.min.css";
 // import { MagnifyingGlass } from "react-loader-spinner";
 import assortment from "../../images/assortment-citrus-fruits.png";
-import productimg1 from "../../images/product-img-1.jpg";
-import productimg2 from "../../images/product-img-2.jpg";
-import productimg3 from "../../images/product-img-3.jpg";
-import productimg4 from "../../images/product-img-4.jpg";
-import productimg5 from "../../images/product-img-5.jpg";
-// import productimg6 from "../../images/product-img-6.jpg";
-import { MagnifyingGlass } from "react-loader-spinner";
+// import { MagnifyingGlass } from "react-loader-spinner";
 
 const dropdownData = [
   {
@@ -103,7 +97,7 @@ const ShopListCol = () => {
       //   <div>
       //     {loaderStatus ? (
       //       <div className="loader-container">
-      //         {/* <PulseLoader loading={loaderStatus} size={50} color="#0aad0a" /> */}
+      //         {/* <PulseLoader loading={loaderStatus} size={50} color="#D96800" /> */}
       //         <MagnifyingGlass
       //           visible={true}
       //           height="100"
@@ -112,7 +106,7 @@ const ShopListCol = () => {
       //           wrapperStyle={{}}
       //           wrapperclassName="magnifying-glass-wrapper"
       //           glassColor="#c0efff"
-      //           color="#0aad0a"
+      //           color="#D96800"
       //         />
       //       </div>
       //     ) : (
@@ -121,7 +115,7 @@ const ShopListCol = () => {
           <div className="container">
             <div className="row fixed-side">
               {/* Vertical Dropdowns Column */}
-              <h5 className="mb-3 mt-8">Categories</h5>
+              <h5 className="mb-3 mt-8">Categorías</h5>
               <div className="col-md-3">
                 {dropdownData.map((dropdown, index) => (
                   <ul className="nav flex-column" key={index}>
@@ -280,7 +274,7 @@ const ShopListCol = () => {
                   <div>
                     {/* range */}
                     <div id="priceRange" className="mb-3" />
-                    <small className="text-muted">Price:</small>{" "}
+                    <small className="text-muted">Precio:</small>{" "}
                     <span id="priceRange-value" className="small" />
                   </div>
                 </div>
@@ -382,8 +376,8 @@ const ShopListCol = () => {
                   <div className="position-absolute p-5 py-8">
                     <h3 className="mb-0">Fresh Fruits </h3>
                     <p>Get Upto 25% Off</p>
-                    <Link to="#" className="btn btn-dark">
-                      Shop Now
+                    <Link to="#" className="btn btn-antojo-primary">
+                      Ver productos
                       <i className="feather-icon icon-arrow-right ms-1" />
                     </Link>
                   </div>
@@ -403,17 +397,8 @@ const ShopListCol = () => {
                 <div>
                   {loaderStatus ? (
                     <div className="loader-container">
-                      {/* <PulseLoader loading={loaderStatus} size={50} color="#0aad0a" /> */}
-                      <MagnifyingGlass
-                        visible={true}
-                        height="100"
-                        width="100"
-                        ariaLabel="magnifying-glass-loading"
-                        wrapperStyle={{}}
-                        wrapperclassName="magnifying-glass-wrapper"
-                        glassColor="#c0efff"
-                        color="#0aad0a"
-                      />
+                      {/* <PulseLoader loading={loaderStatus} size={50} color="#D96800" /> */}
+                      <p>Cargando...</p>
                     </div>
                   ) : (
                     <>
@@ -462,13 +447,13 @@ const ShopListCol = () => {
                               className="form-select"
                               aria-label="Default select example"
                             >
-                              <option selected>Sort by: Featured</option>
+                              <option selected>Ordenar por: Featured</option>
                               <option value="Low to High">
-                                Price: Low to High
+                                Precio: Low to High
                               </option>
                               <option value="High to Low">
                                 {" "}
-                                Price: High to Low
+                                Precio: High to Low
                               </option>
                               <option value="Release Date">
                                 {" "}
@@ -499,9 +484,9 @@ const ShopListCol = () => {
                                     <Link to="#!">
                                       {/* img */}
                                       <img
-                                        src={productimg1}
+                                        src="/images/producto-predeterminado.svg"
                                         alt="Grocery Ecommerce Template"
-                                        className="mb-3 img-fluid"
+                                        className="mb-3 img-fluid predetermined-img"
                                       />
                                     </Link>
                                   </div>
@@ -558,7 +543,7 @@ const ShopListCol = () => {
                                           className="bi bi-eye"
                                           data-bs-toggle="tooltip"
                                           data-bs-html="true"
-                                          title="Quick View"
+                                          title="Vista rápida"
                                         />
                                       </Link>
                                       <Link
@@ -566,7 +551,7 @@ const ShopListCol = () => {
                                         className="btn btn-icon btn-sm btn-outline-gray-400 text-muted"
                                         data-bs-toggle="tooltip"
                                         data-bs-html="true"
-                                        title="Wishlist"
+                                        title="Favoritos"
                                       >
                                         <i className="bi bi-heart" />
                                       </Link>
@@ -575,7 +560,7 @@ const ShopListCol = () => {
                                         className="btn btn-icon btn-sm btn-outline-gray-400 text-muted"
                                         data-bs-toggle="tooltip"
                                         data-bs-html="true"
-                                        title="Compare"
+                                        title="Comparar"
                                       >
                                         <i className="bi bi-arrow-left-right" />
                                       </Link>
@@ -584,7 +569,7 @@ const ShopListCol = () => {
                                     <div className="mt-2">
                                       <Link
                                         to="#!"
-                                        className="btn btn-primary "
+                                        className="btn btn-antojo-primary "
                                       >
                                         <svg
                                           xmlns="http://www.w3.org/2000/svg"
@@ -622,9 +607,9 @@ const ShopListCol = () => {
                                     <Link to="#!">
                                       {/* img */}
                                       <img
-                                        src={productimg2}
+                                        src="/images/producto-predeterminado.svg"
                                         alt="Grocery Ecommerce Template"
-                                        className="mb-3 img-fluid"
+                                        className="mb-3 img-fluid predetermined-img"
                                       />
                                     </Link>
                                   </div>
@@ -678,7 +663,7 @@ const ShopListCol = () => {
                                           className="bi bi-eye"
                                           data-bs-toggle="tooltip"
                                           data-bs-html="true"
-                                          title="Quick View"
+                                          title="Vista rápida"
                                         />
                                       </Link>
                                       <Link
@@ -686,7 +671,7 @@ const ShopListCol = () => {
                                         className="btn btn-icon btn-sm btn-outline-gray-400 text-muted"
                                         data-bs-toggle="tooltip"
                                         data-bs-html="true"
-                                        title="Wishlist"
+                                        title="Favoritos"
                                       >
                                         <i className="bi bi-heart" />
                                       </Link>
@@ -695,7 +680,7 @@ const ShopListCol = () => {
                                         className="btn btn-icon btn-sm btn-outline-gray-400 text-muted"
                                         data-bs-toggle="tooltip"
                                         data-bs-html="true"
-                                        title="Compare"
+                                        title="Comparar"
                                       >
                                         <i className="bi bi-arrow-left-right" />
                                       </Link>
@@ -704,7 +689,7 @@ const ShopListCol = () => {
                                     <div className="mt-2">
                                       <Link
                                         to="#!"
-                                        className="btn btn-primary "
+                                        className="btn btn-antojo-primary "
                                       >
                                         <svg
                                           xmlns="http://www.w3.org/2000/svg"
@@ -741,16 +726,16 @@ const ShopListCol = () => {
                                   <div className="text-center position-relative">
                                     <div className=" position-absolute top-0">
                                       {/* badge */}{" "}
-                                      <span className="badge bg-success">
+                                      <span className="badge badge-disponible">
                                         14%
                                       </span>
                                     </div>
                                     <Link to="#!">
                                       {/* img */}
                                       <img
-                                        src={productimg3}
+                                        src="/images/producto-predeterminado.svg"
                                         alt="Grocery Ecommerce Template"
-                                        className="mb-3 img-fluid"
+                                        className="mb-3 img-fluid predetermined-img"
                                       />
                                     </Link>
                                   </div>
@@ -804,7 +789,7 @@ const ShopListCol = () => {
                                           className="bi bi-eye"
                                           data-bs-toggle="tooltip"
                                           data-bs-html="true"
-                                          title="Quick View"
+                                          title="Vista rápida"
                                         />
                                       </Link>
                                       <Link
@@ -812,7 +797,7 @@ const ShopListCol = () => {
                                         className="btn btn-icon btn-sm btn-outline-gray-400 text-muted"
                                         data-bs-toggle="tooltip"
                                         data-bs-html="true"
-                                        title="Wishlist"
+                                        title="Favoritos"
                                       >
                                         <i className="bi bi-heart" />
                                       </Link>
@@ -821,7 +806,7 @@ const ShopListCol = () => {
                                         className="btn btn-icon btn-sm btn-outline-gray-400 text-muted"
                                         data-bs-toggle="tooltip"
                                         data-bs-html="true"
-                                        title="Compare"
+                                        title="Comparar"
                                       >
                                         <i className="bi bi-arrow-left-right" />
                                       </Link>
@@ -830,7 +815,7 @@ const ShopListCol = () => {
                                     <div className="mt-2">
                                       <Link
                                         to="#!"
-                                        className="btn btn-primary "
+                                        className="btn btn-antojo-primary "
                                       >
                                         <svg
                                           xmlns="http://www.w3.org/2000/svg"
@@ -868,9 +853,9 @@ const ShopListCol = () => {
                                     <Link to="#!">
                                       {/* img */}
                                       <img
-                                        src={productimg4}
+                                        src="/images/producto-predeterminado.svg"
                                         alt="Grocery Ecommerce Template"
-                                        className="mb-3 img-fluid"
+                                        className="mb-3 img-fluid predetermined-img"
                                       />
                                     </Link>
                                   </div>
@@ -927,7 +912,7 @@ const ShopListCol = () => {
                                           className="bi bi-eye"
                                           data-bs-toggle="tooltip"
                                           data-bs-html="true"
-                                          title="Quick View"
+                                          title="Vista rápida"
                                         />
                                       </Link>
                                       <Link
@@ -935,7 +920,7 @@ const ShopListCol = () => {
                                         className="btn btn-icon btn-sm btn-outline-gray-400 text-muted"
                                         data-bs-toggle="tooltip"
                                         data-bs-html="true"
-                                        title="Wishlist"
+                                        title="Favoritos"
                                       >
                                         <i className="bi bi-heart" />
                                       </Link>
@@ -944,7 +929,7 @@ const ShopListCol = () => {
                                         className="btn btn-icon btn-sm btn-outline-gray-400 text-muted"
                                         data-bs-toggle="tooltip"
                                         data-bs-html="true"
-                                        title="Compare"
+                                        title="Comparar"
                                       >
                                         <i className="bi bi-arrow-left-right" />
                                       </Link>
@@ -953,7 +938,7 @@ const ShopListCol = () => {
                                     <div className="mt-2">
                                       <Link
                                         to="#!"
-                                        className="btn btn-primary "
+                                        className="btn btn-antojo-primary "
                                       >
                                         <svg
                                           xmlns="http://www.w3.org/2000/svg"
@@ -991,9 +976,9 @@ const ShopListCol = () => {
                                     <Link to="#!">
                                       {/* img */}
                                       <img
-                                        src={productimg5}
+                                        src="/images/producto-predeterminado.svg"
                                         alt="Grocery Ecommerce Template"
-                                        className="mb-3 img-fluid"
+                                        className="mb-3 img-fluid predetermined-img"
                                       />
                                     </Link>
                                   </div>
@@ -1050,7 +1035,7 @@ const ShopListCol = () => {
                                           className="bi bi-eye"
                                           data-bs-toggle="tooltip"
                                           data-bs-html="true"
-                                          title="Quick View"
+                                          title="Vista rápida"
                                         />
                                       </Link>
                                       <Link
@@ -1058,7 +1043,7 @@ const ShopListCol = () => {
                                         className="btn btn-icon btn-sm btn-outline-gray-400 text-muted"
                                         data-bs-toggle="tooltip"
                                         data-bs-html="true"
-                                        title="Wishlist"
+                                        title="Favoritos"
                                       >
                                         <i className="bi bi-heart" />
                                       </Link>
@@ -1067,7 +1052,7 @@ const ShopListCol = () => {
                                         className="btn btn-icon btn-sm btn-outline-gray-400 text-muted"
                                         data-bs-toggle="tooltip"
                                         data-bs-html="true"
-                                        title="Compare"
+                                        title="Comparar"
                                       >
                                         <i className="bi bi-arrow-left-right" />
                                       </Link>
@@ -1076,7 +1061,7 @@ const ShopListCol = () => {
                                     <div className="mt-2">
                                       <Link
                                         to="#!"
-                                        className="btn btn-primary "
+                                        className="btn btn-antojo-primary "
                                       >
                                         <svg
                                           xmlns="http://www.w3.org/2000/svg"

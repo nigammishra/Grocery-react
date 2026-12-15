@@ -30259,3 +30259,234 @@ background-color: #f3f6ff;
 .support-btn:hover {
   background-color: #1b5e20;
 }
+
+.predetermined-img {
+  object-fit: contain;
+  background: #FFF8EE;
+  padding: 12px;
+  height: 200px;
+  width: 100%;
+  display: block;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
+
+:root {
+  --brand-brown-dark: #4A210D;
+  --brand-brown: #6B2E0B;
+  --brand-orange: #D96800;
+  --brand-orange-light: #E98522;
+  --brand-cream: #FFF8EE;
+  --brand-cream-soft: #F7EBDD;
+  --brand-beige: #EAD7C1;
+  --brand-white: #FFFFFF;
+  --brand-text: #2D1B12;
+  --brand-text-muted: #6F5B4D;
+  --brand-border: #E5D3C0;
+}
+
+.antojo-footer {
+  background: var(--brand-brown-dark);
+  color: var(--brand-cream);
+}
+
+.antojo-section-soft {
+  background: var(--brand-cream-soft);
+}
+
+.antojo-section-beige {
+  background: var(--brand-beige);
+}
+
+.badge-disponible {
+  background: var(--brand-cream-soft);
+  color: var(--brand-brown);
+  border: 1px solid var(--brand-border);
+}
+
+.badge-oferta {
+  background: var(--brand-orange);
+  color: var(--brand-white);
+}
+
+.badge-nuevo {
+  background: var(--brand-beige);
+  color: var(--brand-brown-dark);
+}
+
+.btn-antojo-primary {
+  background: var(--brand-orange);
+  color: var(--brand-white);
+  border: 1px solid var(--brand-orange);
+}
+
+.btn-antojo-primary:hover,
+.btn-antojo-primary:focus {
+  background: var(--brand-brown);
+  border-color: var(--brand-brown);
+  color: var(--brand-white);
+}
+
+.btn-antojo-secondary {
+  background: var(--brand-cream);
+  color: var(--brand-brown-dark);
+  border: 1px solid var(--brand-border);
+}
+
+.btn-antojo-secondary:hover,
+.btn-antojo-secondary:focus {
+  background: var(--brand-cream-soft);
+  border-color: var(--brand-brown);
+  color: var(--brand-brown-dark);
+}
+
+.product-price {
+  color: var(--brand-orange);
+  font-weight: 600;
+}
+
+.product-price-old {
+  color: var(--brand-text-muted);
+  text-decoration: line-through;
+}
+
+.category-card {
+  background: var(--brand-white);
+  border: 1px solid var(--brand-border);
+}
+
+.category-card:hover,
+.category-card.active {
+  background: var(--brand-cream-soft);
+  border-color: var(--brand-orange);
+  color: var(--brand-brown-dark);
+}
+
+
+.antojo-footer {
+  background: var(--brand-cream);
+  border-top: 1px solid var(--brand-border);
+  color: var(--brand-text);
+  padding: 48px 0 0;
+}
+
+.antojo-footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.antojo-footer h2 {
+  color: var(--brand-orange);
+  font-weight: bold;
+}
+
+.antojo-footer h3,
+.antojo-footer h4 {
+  color: var(--brand-brown-dark);
+  margin-bottom: 16px;
+}
+
+.antojo-footer p,
+.antojo-footer a {
+  color: var(--brand-text-muted);
+  text-decoration: none;
+}
+
+.antojo-footer a:hover {
+  color: var(--brand-orange);
+}
+
+.antojo-footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.antojo-footer li {
+  margin-bottom: 10px;
+}
+
+.antojo-footer-bottom {
+  margin-top: 40px;
+  padding: 18px 0;
+  background: var(--brand-brown-dark);
+  color: var(--brand-cream);
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Responsividad para Footer */
+@media (max-width: 991px) {
+  .antojo-footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .antojo-footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+/* Scroll To Top Button Overrides */
+.scroll-to-top-button {
+  background-color: var(--brand-orange) !important;
+  color: white !important;
+  border-radius: 8px !important;
+  width: 40px !important;
+  height: 40px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1) !important;
+  border: none !important;
+}
+
+.scroll-to-top-button:hover {
+  background-color: var(--brand-brown) !important;
+}
+
+
+.antojo-logo-header {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  max-height: 72px;
+  height: auto;
+  object-fit: contain;
+}
+
+.antojo-logo-footer {
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 991px) {
+  .antojo-logo-header {
+    max-width: 190px;
+    max-height: 60px;
+  }
+
+  .antojo-logo-footer {
+    max-width: 190px;
+  }
+}
+
+@media (max-width: 575px) {
+  .antojo-logo-header {
+    max-width: 150px;
+    max-height: 48px;
+  }
+
+  .antojo-logo-footer {
+    max-width: 160px;
+  }
+}
+
